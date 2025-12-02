@@ -1,0 +1,86 @@
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f6f6d5;
+  padding: 15px 50px;
+}
+
+header .logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8em;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: #6b2a2a;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Estilos básicos */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li {
+  position: relative;
+}
+
+nav a {
+  text-decoration: none;
+  color: #6b2a2a;
+  font-weight: bold;
+}
+
+/* Menú dropdown oculto */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%; /* justo debajo del botón */
+  left: 0;
+  background: #f6f6d5;
+  border: 1px solid #6b2a2a;
+  border-radius: 5px;
+  padding: 10px;
+  min-width: 120px;
+  z-index: 1000;
+}
+
+.dropdown-menu li {
+  margin: 5px 0;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 5px 10px;
+  color: #6b2a2a;
+  font-weight: normal;
+}
+
+.dropdown-menu a:hover {
+  background: #e0e0c0;
+  border-radius: 3px;
+}
+
+/* Clase para mostrar el menú */
+.show {
+  display: block;
+}
+
+.skip-link {
+  position:absolute; left:-999px; top:auto;
+}
+.skip-link:focus {
+  left: 16px; top: 16px; background:#fff; padding:8px 12px; outline:2px solid #000;
+  z-index: 1000;
+}

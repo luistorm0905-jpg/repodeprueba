@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Table Française</title>
+  <link rel="stylesheet" href="home/css/home.css">
+  <link rel="stylesheet" href="common/css/header.css">
+  <link rel="stylesheet" href="common/css/footer.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Open+Sans&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">La Table Française</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <!-- Menú con dropdown -->
+      <li class="dropdown">
+        <a href="#" id="platillos-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu-platillos">Platillos</a>
+        <ul class="dropdown-menu">
+          <li><a href="platillos/platillos.html?tipo=salados">Salados</a></li>
+          <li><a href="platillos/platillos.html?tipo=dulces">Dulces</a></li>
+        </ul>
+      </li>
+        <li><a href="contacto/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+
+  <main id="contenido">
+    <section id="personal-message-section">
+      <div id="personal-msg" aria-live="polite"></div>
+    </section>
+    <!-- CARRUSEL -->
+    <section class="carousel">
+      <img id="carousel-img" src="images/carousel_images/croissant.webp" alt="Carrusel de platillos">
+      <div class="carousel-indicators" id="carousel-indicators"></div>
+    </section>
+
+    <section class="platillos-y-texto">
+    <!-- PLATILLOS MÁS VISTOS -->
+    <section class="platillos">
+    <h2>Platillos más vistos</h2>
+    <div id="platillos-container" class="grid-platillos">
+    </div>
+    </section>
+
+    <!-- TEXTO DESCRIPTIVO -->
+    <div class="texto">
+      <h2>La cocina francesa: tradición, arte y sabor.</h2>
+      <p>
+        La gastronomía francesa es reconocida en todo el mundo por su elegancia, diversidad y profundo valor cultural. 
+        Desde un sencillo croissant recién horneado hasta un refinado Boeuf Bourguignon, cada plato refleja siglos de historia, creatividad y pasión por el buen comer. 
+      </p>
+      <p>
+        En <strong>La Table Française</strong> te invitamos a descubrir los sabores que han marcado generaciones, explorando recetas tradicionales, productos regionales y la influencia que Francia ha tenido en la cocina internacional. Aquí, cada plato es más que un alimento: es una historia, una experiencia y un viaje cultural.
+      </p>
+    </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </footer>
+
+  <script src="home/js/carousel.js"></script>
+  <script src="home/js/platillos.js"></script>
+  <script src="common/js/menu.js"></script>
+  <script src="home/js/messages.js"></script>
+
+</body>
+</html>

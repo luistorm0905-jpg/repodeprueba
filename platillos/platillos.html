@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Platillos Salados</title>
+  <link href="https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/platillos.css">
+  <link rel="stylesheet" href="../common/css/header.css">
+  <link rel="stylesheet" href="../common/css/footer.css">
+</head>
+<body>
+  <header>
+    <div class="logo">La Table Française</div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <!-- Menú con dropdown -->
+      <li class="dropdown">
+        <a href="#" id="platillos-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu-platillos">Platillos</a>
+        <ul class="dropdown-menu">
+          <li><a href="../platillos/platillos.html?tipo=salados">Salados</a></li>
+          <li><a href="../platillos/platillos.html?tipo=dulces">Dulces</a></li>
+        </ul>
+      </li>
+        <li><a href="../contacto/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- TEXTO DESCRIPTIVO -->
+  <main class="container">
+    <h1 id="titulo"></h1>
+    <p id="descripcion"></p>
+    <!-- GRID DE PLATILLOS -->
+    <section class="platillos" id="platillos-container"></section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </footer>
+
+  <script src="../common/js/menu.js"></script>
+  <script src="../common/js/platillos_data.js"></script>
+  <script src="js/platillos_grid.js"></script>
+</body>
+</html>

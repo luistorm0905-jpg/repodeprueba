@@ -1,0 +1,22 @@
+/* FOOTER */
+footer {
+  background: #f6f6d5;
+  padding: 20px 40px;
+}
+
+footer .social {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start; /* A la izquierda */
+}
+
+footer .social a {
+  font-size: 1.5rem;
+  color: #333;
+  transition: color 0.3s;
+  text-decoration: none;
+}
+
+footer .social a:hover {
+  color: #6b2a2a; /* color vino al pasar el mouse */
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Platillos Salados</title>
+  <link href="https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/contacto.css">
+  <link rel="stylesheet" href="../common/css/header.css">
+  <link rel="stylesheet" href="../common/css/footer.css">
+</head>
+<body>
+  <header>
+    <div class="logo">La Table Française</div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <!-- Menú con dropdown -->
+      <li class="dropdown">
+        <a href="#" id="platillos-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu-platillos">Platillos</a>
+        <ul class="dropdown-menu">
+           <li><a href="../platillos/platillos.html?tipo=salados">Salados</a></li>
+          <li><a href="../platillos/platillos.html?tipo=dulces">Dulces</a></li>
+        </ul>
+      </li>
+        <li><a href="../contacto/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Contacto</h1>
+    <p><em>¿Quieres saber más sobre La Table Française?</em></p>
+
+    <p>Escríbenos o síguenos en nuestras redes sociales.</p>
+
+    <ul class="info">
+      <li>📍 Dirección: 123 Rue de la Gastronomie, París, Francia</li>
+      <li>📞 Teléfono: +33 123456789</li>
+      <li>📧 Correo electrónico: <a href="mailto:contacto@latablefrancaise.com">contacto@latablefrancaise.com</a></li>
+      <li>⏰ Horarios de atención: Lunes a Viernes — 9:00 a.m. a 6:00 p.m.</li>
+    </ul>
+
+    <h3>Síguenos en:</h3>
+    <ul class="redes">
+      <li>Instagram: <a href="https://instagram.com/latablefrancaise" target="_blank">@latablefrancaise</a></li>
+      <li>Facebook: <a href="https://facebook.com/latablefrancaise" target="_blank">La Table Française</a></li>
+      <li>Twitter: <a href="https://twitter.com/latablefr" target="_blank">@latablefr</a></li>
+    </ul>
+
+    <div class="sello">
+      <img src="../images/traditional.jpg" alt="Sello de autenticidad francés">
+    </div>
+  </main>
+
+<!-- FOOTER -->
+  <footer>
+    <div class="social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </footer>
+
+  <script src="../common/js/menu.js"></script>
+  <script src="../common/js/platillos_data.js"></script>
+  <script src="js/descripcion.js"></script>
+</body>
+</html>

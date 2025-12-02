@@ -1,0 +1,208 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Jacques Francois', serif;
+  background-color: #fafafa;
+  color: #333;
+}
+
+/* CARRUSEL */
+.carousel {
+  width: 100%;
+  height: 500px;   
+  overflow: hidden;
+  position: relative;
+}
+
+.carousel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+
+  /* transición de opacidad */
+  opacity: 1;
+  transition: opacity 1s ease-in-out;
+}
+
+/* INDICADORES DEL CARRUSEL */
+.carousel-indicators {
+  position: absolute;
+  bottom: 0; /* pegado abajo del carrusel */
+  left: 0;
+  width: 100%; /* ocupa todo el ancho */
+  background-color: rgba(0, 35, 149, 0.5); /* azul translúcido */
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 10px 0;
+}
+
+.carousel-indicators span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  background-color: gray; /* puntos inactivos */
+  transition: background-color 0.3s ease;
+}
+
+.carousel-indicators .active {
+  background-color: white; /* punto activo */
+}
+
+/* PLATILLOS Y TEXTO */
+.platillos-y-texto {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px;
+}
+
+/* Platillos con línea divisoria */
+.platillos {
+  flex: 1;
+  padding-right: 40px;
+  border-right: 2px solid #000; /* Línea negra vertical */
+}
+
+.grid-platillos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px;
+}
+
+.grid-platillos img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Texto */
+.texto {
+  flex: 1;
+  padding-left: 40px; /* Para separar el texto de la línea */
+}
+
+h2 {
+  text-align: center;       /* centra el título */
+  font-size: 2.5rem;          /* tamaño más grande (ajústalo según quieras) */
+  margin-bottom: 20px;      /* espacio debajo */
+  font-weight: bold;        /* más presencia */
+}
+
+.texto p {
+  font-size: 1.5rem;
+  line-height: 1.6;
+}
+
+/* PLATILLOS */
+#platillos-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  grid-template-rows: repeat(2, 1fr);    
+  gap: 20px;
+  padding: 20px;
+}
+
+.platillo-card {
+  position: relative;
+  aspect-ratio: 1 / 1; /* cuadradas */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.platillo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.platillo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.platillo-card p {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  margin: 0;
+  padding: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-align: center;
+  color: #000;
+  background: rgba(255, 255, 255, 0.8); 
+}
+
+/* TEXTO */
+.texto {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px;
+}
+
+.texto h2 {
+  color: #6b2a2a;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 15px;
+}
+
+/* MÓVIL PRIMERO */
+html { font-size: 100%; } /* 16px */
+body { line-height: 1.5; }
+
+/* Header: colapsa menú si hace falta */
+@media (max-width: 768px) {
+  header { padding: 12px 16px; }
+  header nav ul { gap: 12px; }
+}
+
+/* Home: carrusel más bajo en móvil */
+@media (max-width: 768px) {
+  .carousel { height: 260px; }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  .carousel { height: 380px; }
+}
+
+/* Platillos: 1 col móvil, 2 col tablet, 3 col desktop (si cambias a grid de cards) */
+@media (max-width: 600px) {
+  .platillos { gap: 12px; padding: 0 8px; }
+  .card { min-width: auto; width: 100%; }
+  .card img { width: 100%; height: 180px; }
+  .card-text { width: 100%; }
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+  .card { max-width: 48%; }
+}
+@media (min-width: 1025px) {
+  .card { max-width: 32%; }
+}
+
+/* Contacto */
+@media (max-width: 768px) {
+  .container { margin: 16px; padding: 0 12px; }
+  h1 { font-size: 1.5rem; }
+  p, li, label { font-size: 1rem; }
+}
+/* mensajes */
+
+#personal-message-section { 
+  margin: 1rem auto;
+  max-width: 1000px;
+  padding: 0.5rem 1rem;
+}
+
+#personal-msg .personal-message {
+  font-size: 1.05rem;
+  background: rgba(255,255,255,0.9);
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}

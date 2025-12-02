@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Platillos Salados</title>
+  <link href="https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/descripcion.css">
+  <link rel="stylesheet" href="../common/css/header.css">
+  <link rel="stylesheet" href="../common/css/footer.css">
+</head>
+<body>
+  <header>
+    <div class="logo">La Table Française</div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <!-- Menú con dropdown -->
+      <li class="dropdown">
+        <a href="#" id="platillos-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu-platillos">Platillos</a>
+        <ul class="dropdown-menu">
+          <li><a href="#">Salados</a></li>
+          <li><a href="#dulces">Dulces</a></li>
+        </ul>
+      </li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 id="nombre"></h1>
+    <p id="descripcion"></p>
+
+    <div class="detalle">
+      <div>
+        <h3>Ingredientes principales:</h3>
+        <ul id="ingredientes"></ul>
+      </div>
+      <div>
+        <h3>Preparación:</h3>
+        <ol id="preparacion"></ol>
+      </div>
+    </div>
+
+    <div class="galeria" id="galeria"></div>
+  </main>
+
+<!-- FOOTER -->
+  <footer>
+    <div class="social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </footer>
+
+  <script src="../common/js/menu.js"></script>
+  <script src="../common/js/platillos_data.js"></script>
+  <script src="js/descripcion.js"></script>
+</body>
+</html>
